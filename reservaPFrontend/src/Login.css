@@ -1,0 +1,81 @@
+.login-contenedor {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100vw;
+  background: linear-gradient(135deg, #6fe1cc 25%, #56ab2f 100%);
+  margin: 0;
+}
+
+.login-caja {
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  width: 350px;
+}
+
+.login-caja h2 {
+  margin-bottom: 30px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.input-grupo {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.login-input {
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+}
+
+.login-boton {
+  width: 100%;
+  padding: 12px;
+  background-color: #56ab2f;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 17px;
+}
+
+.login-boton:hover{
+  background: #438424;
+}
+
+
+.registro-contenedor {
+  margin-top: 25px;
+  border-top: 2.5px solid #eee;
+  padding-top: 15px;
+  text-align: center;
+}
+
+.registro-contenedor p {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.registrar-boton {
+  background: none;
+  border: none;
+  color: #56ab2f;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.registrar-boton:hover {
+  text-decoration: underline;
+  color: #458a25;
+}
